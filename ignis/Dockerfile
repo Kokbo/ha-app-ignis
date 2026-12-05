@@ -3,7 +3,7 @@
 # This default is the base image (build.yaml is deprecated, so the Supervisor no
 # longer passes BUILD_FROM). Keep it in step with version in config.yaml;
 # .github/scripts/update-ignis.sh updates both.
-ARG BUILD_FROM=nobbe/ignis:0.9.0
+ARG BUILD_FROM=nobbe/ignis:0.9.1
 FROM ${BUILD_FROM}
 
 LABEL \

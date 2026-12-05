@@ -1,5 +1,5 @@
 name: Ignis (Obsidian)
-version: "0.9.0"
+version: "0.9.1"
 slug: ignis
 description: Obsidian in the browser, with your vaults stored on Home Assistant
 url: https://github.com/Kokbo/ha-app-ignis

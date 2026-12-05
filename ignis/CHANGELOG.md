@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.1
+
+- Update Ignis to 0.9.1 (Obsidian 1.15.1). [Upstream changes](https://github.com/Nystik-gh/ignis/compare/v0.9.0+obsidian.1.14.4...v0.9.1+obsidian.1.15.1)
+
 ## 0.9.0
 
 - First release, based on Ignis 0.9.0 (Obsidian 1.14.4).
